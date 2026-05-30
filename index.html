@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Easy Loan Calculator</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffb6d9,#ff85c2);
+}
+
+nav{
+    background:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    color:white;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    color:white;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#2563eb;
+    color:white;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:50px 20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:250px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">LoanPro</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Smart Loan Calculator</h1>
+    <p>Calculate your loan payments instantly and accurately.</p>
+    <a href="calculator.html" class="btn">Open Calculator</a>
+</section>
+
+<section class="features">
+    <div class="card">
+        <h3>Fast</h3>
+        <p>Instant loan calculations.</p>
+    </div>
+
+    <div class="card">
+        <h3>Secure</h3>
+        <p>100% browser-based calculation.</p>
+    </div>
+
+    <div class="card">
+        <h3>Professional</h3>
+        <p>Modern responsive design.</p>
+    </div>
+</section>
+
+</body>
+</html>
